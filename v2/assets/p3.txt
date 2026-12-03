@@ -1,9 +1,4 @@
-emap`,{envMap:{value:null},flipEnvMap:{value:-1}},`
-
-		varying vec3 vWorldDirection;
-
-		uniform samplerCube envMap;
-		uniform float flipEnvMap;
+Map;
 
 		void main() {
 
