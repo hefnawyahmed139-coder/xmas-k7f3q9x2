@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>هدية الكريسماس — Christmas Surprise</title>
+    <style>
+      html,body{margin:0;height:100%;background:#0F291E;color:#FAF6EE;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+      .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}
+      .card{max-width:420px}
+      h1{font-size:20px;font-weight:700;margin:0 0 8px}
+      p{font-size:14px;line-height:1.7;color:#C6D2CA;margin:0}
+      a{color:#E3C47A}
+      .snow{font-size:34px;margin-bottom:14px}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <div class="snow">🎁</div>
+        <h1>اللينك مش مظبوط</h1>
+        <p>
+          يمكن اللينك اتقطع وهو بيتبعت. اطلب من اللي بعتهولك يبعته تاني كامل، أو افتح
+          <a href="/xmas-k7f3q9x2/">صفحة الهدية</a>.
+        </p>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var parts = location.pathname.split('/').filter(Boolean);
+        var base = parts.length ? '/' + parts[0] + '/v2/' : '/v2/';
+        var idx = parts.indexOf('r');
+        if (idx === -1 || !parts[idx + 1]) return;
+        var code = decodeURIComponent(parts[idx + 1]);
+        var f = code.split('.');
+        if (f.length !== 4) return;
+        if (!/^[a-f0-9]{12}$/.test(f[0]) || !/^[a-f0-9]{12}$/.test(f[2])) return;
+        location.replace(
+          base + '#u=' + f[0] + '&k=' + encodeURIComponent(f[1]) + '&v=' + f[2] + '&w=' + encodeURIComponent(f[3])
+        );
+      })();
+    </script>
+  </body>
+</html>
